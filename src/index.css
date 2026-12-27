@@ -1,0 +1,12 @@
+@tailwind base;@tailwind components;@tailwind utilities;
+html{scroll-behavior:smooth}body{@apply bg-cream text-cocoa font-sans}
+h1,h2,h3{@apply font-display}h2{@apply text-3xl md:text-4xl mb-6}
+:focus-visible{outline:3px solid #8e2c4c;outline-offset:2px}
+@layer components{.wrap{@apply max-w-6xl mx-auto px-5}.sec{@apply wrap py-16}
+.btn{@apply inline-flex items-center justify-center gap-2 rounded-full bg-berry text-white font-bold px-6 py-3 transition hover:bg-cocoa}
+.alt{@apply bg-transparent text-cocoa border-2 border-cocoa hover:text-white}
+.field{@apply w-full rounded-xl border border-beige bg-white px-4 py-3}
+.grid3{@apply grid gap-6 sm:grid-cols-2 lg:grid-cols-3}}
+.scallop{height:18px;background:radial-gradient(circle at 18px 0,#f6ccd2 17px,transparent 18px) repeat-x;background-size:36px 18px}
+@supports (animation-timeline:view()){@media (prefers-reduced-motion:no-preference){.reveal{animation:up linear both;animation-timeline:view();animation-range:entry 0% entry 40%}}}
+@keyframes up{from{opacity:.2;transform:translateY(24px)}}
